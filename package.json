@@ -1,0 +1,14 @@
+{
+  "name": "residents-tools",
+  "version": "2.5.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
